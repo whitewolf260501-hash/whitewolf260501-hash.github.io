@@ -52,3 +52,12 @@ input,select{font:inherit;min-width:0;width:100%;border:1px solid #505e8a;border
 .project-links{display:flex;flex-wrap:wrap;gap:4px 12px;margin-top:6px;font-size:.82rem}
 .project-links a:first-child{color:var(--gold)}
 @media(min-width:561px){.profile{grid-template-columns:155px minmax(0,1fr);gap:30px}.profile-copy{grid-column:2;grid-row:1}.portrait{grid-column:1;grid-row:1}.profile::before{inset:0 40% 0 0;mask-image:linear-gradient(to left,transparent,#000 55%)}}
+
+.academic{padding:15px 16px;background:linear-gradient(135deg,#202744,var(--panel) 72%);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:7px}
+.academic .academic-status{color:var(--mint);font-weight:700;font-size:.87rem}
+.academic details{margin-top:12px;border-top:1px solid var(--line);padding-top:9px}
+.academic summary{cursor:pointer;color:var(--blue);font-weight:650;font-size:.9rem}
+.semester-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;margin-top:14px}
+.semester-grid h4{font-size:.86rem;color:var(--gold);margin:0 0 4px}
+.semester-grid ul{margin:0;padding-left:1.15em;color:var(--muted);font-size:.84rem}
+@media(max-width:560px){.semester-grid{grid-template-columns:minmax(0,1fr)}}
