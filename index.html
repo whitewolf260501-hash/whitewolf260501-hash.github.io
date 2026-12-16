@@ -10,23 +10,35 @@
 </head>
 <body id="inicio">
 <a class="skip" href="#contenido">Saltar al contenido</a>
-<header><div class="wrap bar">
-  <a class="logo" href="#inicio"><span aria-hidden="true">MC</span> Manuel Crisóstomo</a>
-  <nav aria-label="Principal"><a href="#casos">Casos de proyecto</a><a href="#proyectos">Catálogo</a><a href="#sobre-mi">Sobre mí</a><a href="#contacto">Contacto</a></nav>
-</div></header>
-<main id="contenido">
-  <section class="hero" aria-labelledby="nombre"><div class="wrap hero-grid">
-    <div><p class="kicker">Portafolio de desarrollo · Chile</p>
-    <h1 id="nombre">Manuel<span>Crisóstomo Vega</span></h1>
-    <p class="intro">Desarrollo aplicaciones web y sistemas conectados. Exploro cómo el software puede convertir lecturas de sensores y documentos en información útil.</p>
-    <div class="actions"><a class="button primary" href="#casos">Ver casos de proyecto</a><a class="button" href="https://github.com/whitewolf260501-hash">Perfil en GitHub ↗</a></div></div>
-    <aside class="hero-panel" aria-labelledby="areas-title"><h2 id="areas-title">Proyectos destacados</h2><ul>
-      <li><span aria-hidden="true">WEB</span> <a href="#caso-ares">ARES-X · Simulación web</a></li>
-      <li><span aria-hidden="true">IoT</span> <a href="#caso-minesafe">MineSafe · Monitoreo IoT</a></li>
-      <li><span aria-hidden="true">IA</span> <a href="#caso-cortex">Mini ACR Cortex · IA local</a></li>
-    </ul></aside>
+<main class="wrap" id="contenido">
+  <section class="profile" aria-labelledby="nombre">
+    <div class="profile-copy">
+      <p class="location"><span aria-hidden="true">◆</span> Chile</p>
+      <h1 id="nombre">Manuel Crisóstomo Vega</h1>
+      <p class="role">Desarrollo web, IoT e IA aplicada</p>
+      <div class="actions">
+        <a class="button primary" href="#proyectos">Ver proyectos <span aria-hidden="true">↓</span></a>
+        <a class="button" href="https://github.com/whitewolf260501-hash">GitHub <span aria-hidden="true">↗</span></a>
+      </div>
+    </div>
+    <div class="portrait" aria-hidden="true"><span>MC</span></div>
+  </section>
+
+  <nav class="quick-nav" aria-label="Contenido del portafolio">
+    <a href="#sobre-mi">Sobre mí</a><a href="#habilidades">Tecnologías</a>
+    <a href="#casos">Casos técnicos</a><a href="#proyectos">Catálogo</a><a href="#contacto">Contacto</a>
+  </nav>
+  <section class="section" id="sobre-mi"><div><h2>Sobre mí</h2>
+    <p class="section-intro">Soy Manuel Antonio Crisóstomo Vega, de Chile. Desarrollo aplicaciones web, sistemas que conectan sensores con un panel y herramientas de IA para consultar documentos locales.</p>
   </div></section>
-  <section class="section" id="casos"><div class="wrap">
+  <section class="section" id="habilidades"><div><h2>Habilidades técnicas</h2>
+    <div class="skills">
+      <div><h3>Lenguajes y web</h3><ul class="tags"><li><b aria-hidden="true">PY</b> Python</li><li><b aria-hidden="true">JS</b> JavaScript</li><li><b aria-hidden="true">TS</b> TypeScript</li><li>HTML</li><li>CSS</li></ul></div>
+      <div><h3>Frameworks y herramientas</h3><ul class="tags"><li>React</li><li>Vite</li><li>Electron</li><li>FastAPI</li><li>Streamlit</li><li>Ollama</li><li>ESP32</li></ul></div>
+      <div><h3>Datos</h3><ul class="tags"><li>Firebase</li></ul></div>
+    </div>
+  </div></section>
+  <section class="section" id="casos"><div>
     <h2>Casos de proyecto</h2>
     <div class="case-grid">
       <article class="case" id="caso-minesafe">
@@ -34,7 +46,7 @@
         <p>Ayuda a supervisar condiciones ambientales en pequeña minería y mantener el seguimiento de incidentes.</p>
         <ol aria-label="Flujo del sistema"><li>Sensores ESP32</li><li>Firebase</li><li>Panel y bitácora</li></ol>
         <p>El panel combina las lecturas con alertas y una bitácora para consultar el historial de cada incidente.</p>
-        <a class="case-link" href="https://github.com/whitewolf260501-hash/MineSafe_Web_Dark_V3">Ver la versión web en GitHub ↗</a>
+        <a class="case-link" href="https://whitewolf260501-hash.github.io/MineSafe_Web_Dark_V3/">Abrir la demo de MineSafe ↗</a>
       </article>
       <article class="case" id="caso-ares">
         <p class="category">Simulación web</p><h3>ARES-X</h3>
@@ -52,17 +64,7 @@
       </article>
     </div>
   </div></section>
-  <section class="section" id="sobre-mi"><div class="wrap"><h2>Sobre mí</h2>
-    <p class="section-intro">Soy Manuel Antonio Crisóstomo Vega, de Chile. Mis proyectos incluyen un sistema de monitoreo ambiental, aplicaciones de inventario y comercio, y un asistente para consultar documentos locales.</p>
-  </div></section>
-  <section class="section" id="habilidades"><div class="wrap"><h2>Habilidades técnicas</h2>
-    <div class="skills">
-      <article><h3>Lenguajes y web</h3><p>Python, JavaScript, TypeScript, HTML y CSS.</p></article>
-      <article><h3>Frameworks y herramientas</h3><p>Vite, Electron, Streamlit, Ollama y ESP32.</p></article>
-      <article><h3>Bases de datos</h3><p>Firebase en MineSafe e Inventario Máquina.</p></article>
-    </div>
-  </div></section>
-  <section class="section" id="proyectos"><div class="wrap"><h2>Catálogo de proyectos</h2>
+  <section class="section" id="proyectos"><div><h2>Catálogo de proyectos</h2>
     <p class="section-intro">Busca por nombre, tecnología o funcionalidad en el catálogo de proyectos.</p>
     <form id="filtros" class="filters" role="search" hidden>
       <label>Buscar proyectos<input id="buscar" type="search" placeholder="Por ejemplo, sensores"></label>
@@ -80,7 +82,7 @@
       <p class="category">Electrónica e IoT</p><h3>MineSafe</h3>
       <p>Monitoreo ambiental para pequeña minería.</p><ul class="tags" aria-label="Tecnologías"><li>ESP32</li><li>Firebase</li><li>Web</li></ul>
       <details><summary>Funcionalidades</summary><p>Reúne lecturas de sensores, alertas y una bitácora de incidentes para facilitar su seguimiento.</p></details>
-      <p class="state">Variantes públicas y privadas en GitHub</p><a href="https://github.com/whitewolf260501-hash/MineSafe_Web_Dark_V3">Ver repositorio de MineSafe ↗</a>
+      <p class="state">Variantes públicas y privadas en GitHub</p><div class="project-links"><a href="https://whitewolf260501-hash.github.io/MineSafe_Web_Dark_V3/">Ver demo de MineSafe ↗</a><a href="https://github.com/whitewolf260501-hash/MineSafe_Web_Dark_V3">Ver repositorio de MineSafe ↗</a></div>
     </article>
 <article class="card" data-category="Simulación">
       <p class="category">Simulación</p><h3>ARES-X</h3>
@@ -110,20 +112,20 @@
       <p class="category">Desarrollo web</p><h3>Tienda 3D Tech</h3>
       <p>Vitrina para productos tecnológicos.</p><ul class="tags" aria-label="Tecnologías"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
       <details><summary>Funcionalidades</summary><p>La portada conecta el catálogo con el carrito de compras.</p></details>
-      <p class="state">Repositorio público</p><a href="https://github.com/whitewolf260501-hash/tienda-3d-tech">Ver repositorio de Tienda 3D Tech ↗</a>
+      <p class="state">Repositorio público</p><div class="project-links"><a href="https://whitewolf260501-hash.github.io/tienda-3d-tech/">Ver demo de Tienda 3D Tech ↗</a><a href="https://github.com/whitewolf260501-hash/tienda-3d-tech">Ver repositorio de Tienda 3D Tech ↗</a></div>
     </article>
 <article class="card" data-category="Bases de datos">
       <p class="category">Bases de datos</p><h3>Inventario Máquina</h3>
       <p>Control de existencias desde la web.</p><ul class="tags" aria-label="Tecnologías"><li>JavaScript</li><li>Firebase</li></ul>
       <details><summary>Funcionalidades</summary><p>Organiza los productos de una máquina y conecta la interfaz de inventario con Firebase.</p></details>
-      <p class="state">Repositorio público</p><a href="https://github.com/whitewolf260501-hash/inventario-maquina">Ver repositorio de Inventario Máquina ↗</a>
+      <p class="state">Repositorio público</p><div class="project-links"><a href="https://whitewolf260501-hash.github.io/inventario-maquina/">Ver demo de Inventario Máquina ↗</a><a href="https://github.com/whitewolf260501-hash/inventario-maquina">Ver repositorio de Inventario Máquina ↗</a></div>
     </article>
     </div>
   </div></section>
-  <section class="section" id="contacto"><div class="wrap"><h2>Contacto y GitHub</h2>
+  <section class="section" id="contacto"><div><h2>Contacto y GitHub</h2>
     <a class="button" href="https://github.com/whitewolf260501-hash">whitewolf260501-hash ↗</a>
   </div></section>
 </main>
-<footer><div class="wrap foot"><span>Manuel Antonio Crisóstomo Vega</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+<footer class="wrap foot"><span>Manuel Antonio Crisóstomo Vega</span><a href="#inicio">Volver arriba ↑</a></footer>
 </body>
 </html>

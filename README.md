@@ -38,3 +38,7 @@ Una vitrina para productos tecnológicos. El recorrido conecta la portada con el
 
 Control de existencias desde la web. La aplicación organiza los productos de una máquina y conecta la interfaz de inventario con Firebase.
 
+
+## Diseño del portafolio
+
+La organización de la página se inspira en la [plantilla de MoureDev](https://github.com/mouredev/portafolio-template). El sitio usa HTML, CSS y JavaScript propios, con una estética de cómic y arcade y despliegue estático en GitHub Pages.
